@@ -1,0 +1,10 @@
+/* src/app/globals.css */
+@config "../../tailwind.config.js";
+@import "tailwindcss";
+
+@layer base {
+  body {
+    margin: 0;
+    font-family: system-ui, sans-serif;
+  }
+}
